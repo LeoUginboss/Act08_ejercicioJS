@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambio de color</title>
+
+    <style>
+        .Inicio{
+            background-image: url(images/comodin.jpg);
+            height: 50vh;
+            background-size: cover;
+            color: rgb(210, 20, 20);
+        }
+
+        .inicio-titulo{
+            padding-top: 10%;
+            padding-left: 5%;
+        }
+    </style>
+
+    <script>
+        function cambiarColor(){
+            const elementos=document.getElementsByClassName('mensaje');
+            for(i=0;i<elementos.length;i++){
+                elementos[i].style.color='orange';
+            }
+        }
+    </script>
+</head>
+<body>
+    <header class="Inicio">
+        <div class="container-fliud"> <!--Con container-fluid hace que la caja contenedora sea al 100%-->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inicio-titulo">
+                        <h1 class="text-center">Comodín</h1>
+                        <p class="text-center">Elijo el color...</p>
+                        <a href="index.html">index</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <p class="mensaje">verde</p>
+    <p class="mensaje">verde</p>
+    <p class="mensaje">VERDEEEE!!!!</p>
+    <input type="button" value="Metamorfosis" onclick="cambiarColor();">
+</body>
+</html>

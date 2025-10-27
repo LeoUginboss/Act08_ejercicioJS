@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El hechicero</title>
+
+    <style>
+        .Inicio{
+            background-image: url(images/hechi.jpg);
+            height: 50vh;
+            background-size: cover;
+            color: rgb(210, 20, 20);
+        }
+
+        .inicio-titulo{
+            padding-top: 10%;
+            padding-left: 5%;
+        }
+
+        .zona{
+            margin-top: 30px;
+            padding: 30vh;
+            background-size: cover;
+        }
+    </style>
+
+    <script>
+        function Resaltar(){
+            let zona=document.querySelector('.zona');
+
+            if(zona.style.display=="none"){
+                zona.style.display="block"
+            }else{
+                zona.style.display="none"
+            }
+            zona.style.backgroundImage="url('images/fireball.jpg')";
+            zona.innerText='FIREBALL!!!!'
+            zona.style.fontSize = "50px";
+        }
+
+    </script>
+</head>
+<body>
+    <header class="Inicio">
+        <div class="container-fliud"> <!--Con container-fluid hace que la caja contenedora sea al 100%-->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inicio-titulo">
+                        <h1 class="text-center">El hechicero</h1>
+                        <p class="text-center">I CAST...</p>
+                        <a href="index.html">index</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="zona" style="display: none;">I cast...</section>
+    <input id="btn" type="button" value="Cast" onclick="Resaltar();">
+
+</body>
+</html>

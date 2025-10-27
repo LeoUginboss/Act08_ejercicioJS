@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador</title>
+
+    <style>
+         .Inicio{
+            background-image: url(images/contador.jpg);
+            height: 50vh;
+            background-size: cover;
+            color: rgb(210, 20, 20);
+        }
+
+        .inicio-titulo{
+            padding-top: 10%;
+            padding-left: 5%;
+        }
+    </style>
+</head>
+<body>
+     <header class="Inicio">
+        <div class="container-fliud"> <!--Con container-fluid hace que la caja contenedora sea al 100%-->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inicio-titulo">
+                        <h1 class="text-center">Contador</h1>
+                        <p class="text-center">A contar!!</p>
+                        <a href="index.html">index</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div>
+        <h1>Contador</h1>
+        <div class="contador">
+            <h2 id="contador">0</h2>
+        </div>
+
+        <div>
+            <button id="aumentar" class="btn-incrementar">Aumentar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El buhonero</title>
+
+    <script>
+        function cambiarTitulo(){
+            document.getElementById('titulo').innerText='Welcome stranger...he he he';
+        }
+
+        function cambiarTitulo2(){
+            document.getElementById('titulo2').innerText='Aaaah good selection...';
+        }
+    </script>
+
+    <style>
+        .Inicio{
+            background-image: url(images/buhonero.jpg);
+            height: 50vh;
+            background-size: cover;
+            color: brown;
+        }
+
+        .inicio-titulo{
+            padding-top: 10%;
+            padding-left: 5%;
+        }
+    </style>
+
+</head>
+<body>
+    <header class="Inicio">
+        <div class="container-fliud"> <!--Con container-fluid hace que la caja contenedora sea al 100%-->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inicio-titulo">
+                        <h1 class="text-center">El buhonero</h1>
+                        <p class="text-center">Hora de intercambiar </p>
+                        <a href="index.html">index</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <h1 id="titulo">Presiona star para comenzar</h1>
+    <input type="button" value="Start" onclick="cambiarTitulo();">
+    <hr>
+
+    <br>
+    <h2 id="titulo2">Presiona continue para seguir con el trueque</h2>
+    <input type="button" value="continue" onclick="cambiarTitulo2();">
+    <hr>
+</body>
+</html>

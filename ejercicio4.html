@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lets paint</title>
+
+    <style>
+         .Inicio{
+            background-image: url(images/paint.webp);
+            height: 50vh;
+            background-size: cover;
+            color: rgb(210, 20, 20);
+        }
+
+        .inicio-titulo{
+            padding-top: 10%;
+            padding-left: 5%;
+        }
+
+        .zona{
+            margin-top: 20px;
+            padding: 50px;
+        }
+    </style>
+
+    <script>
+        function pintar(){
+             const tareas=document.querySelectorAll('.zona');
+            tareas.forEach((zona,index) => {
+                zona.style.backgroundColor='orange';
+            });
+        }
+    </script>
+</head>
+<body>
+     <header class="Inicio">
+        <div class="container-fliud"> <!--Con container-fluid hace que la caja contenedora sea al 100%-->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inicio-titulo">
+                        <h1 class="text-center">Clase de arte</h1>
+                        <p class="text-center">A pintar!!</p>
+                        <a href="index.html">index</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="zona">zona 1</section>
+    <section class="zona">zona 2</section>
+    <section class="zona">zona 2</section>
+    <input type="button" value="Pintar" onclick="pintar();">
+</body>
+</html>
